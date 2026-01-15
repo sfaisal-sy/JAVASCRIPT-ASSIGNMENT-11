@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASSIGNMENT-11</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="stylex.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container my-3">
+        <div class="row">
+            <div class="col  text-center ">
+
+                <a href="" onclick="alert('YOU TRIGGER THE CLICK EVENT')">click me</a>
+
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container my-5 mx-auto">
+        <div class="row my-2 mx-auto">
+            <div class="col-md-4 my-2 ">
+                <img src="IMAGES/M1.jpg" class="img-thumbnail" alt="IMG" onclick="alert('NOT IN STOCK')">
+                <!-- <img src="IMAGES/M1.jpg" alt="img" width="100%" onclick="alert('NOT IN STOCK')"> -->
+            </div>
+            <div class="col-md-4 my-2  ">
+                <img src="IMAGES/M1.jpg" class="img-thumbnail" alt="IMG" onclick="alert('NOT IN STOCK')">
+                <!-- <img src="IMAGES/M1.jpg" alt="img" width="100%" onclick="alert('NOT IN STOCK')"> -->
+            </div>
+            <div class="col-md-4 my-2 ">
+                <img src="IMAGES/M1.jpg" class="img-thumbnail" alt="IMG" onclick="alert('NOT IN STOCK')">
+                <!-- <img src="IMAGES/M1.jpg" alt="img" width="100%" onclick="alert('NOT IN STOCK')"> -->
+            </div>
+        </div>
+    </div>
+    <hr>
+
+    <div class="container">
+        <div class="row">
+            <div class="col my-2 mx-auto">
+
+                <table class="table table-bordered border-primary text-center">
+                    <tr>
+                        <td>
+                            SR.NO
+                        </td>
+                        <td>
+                            STUDENT-NAME
+                        </td>
+                        <td>
+                            CLASS
+                        </td>
+                        <td>
+                            ACTION
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            1
+                        </td>
+                        <td>
+                            Jhone
+                        </td>
+                        <td>
+                            10
+                        </td>
+                        <td>
+                            <button onclick="">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            2
+                        </td>
+                        <td>
+                            STUDENT-NAME
+                        </td>
+                        <td>
+                            8
+                        </td>
+                        <td>
+                            <button onclick="">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            3
+                        </td>
+                        <td>
+                            STUDENT-NAME
+                        </td>
+                        <td>
+                            9
+                        </td>
+                        <td>
+                            <button onclick="">Delete</button>
+                        </td>
+                    </tr>
+                </table>
+
+            </div>
+        </div>
+    </div>
+    <hr>
+
+    <div class="container my-5 mx-auto">
+        <div class="row my-2 mx-auto">
+            <div class="col-6 my-2 mx-auto my-2 ">
+                <img id="imgone" src="IMAGES/M1.jpg" class="img-thumbnail" alt="IMG"
+                    onmouseover="src='IMAGES/photo-1567581935884-3349723552ca.jpg'" onmouseout="src='IMAGES/M1.jpg'">
+            </div>
+        </div>
+    </div>
+    <hr>
+
+    <div class="container p-2">
+        <div class="row" >
+            <div class="col-6">
+                <div class="d-grid gap-2">
+                    
+                    <button id="increse" class="btn btn-primary" type="button">INCRESE-COUNT</button>
+                </div>
+            </div>
+            <div class="col-6">
+
+               <div class="d-grid gap-2">
+                   
+                    <button id="decrese" class="btn btn-primary" type="button">DECRESE-COUNT</button>
+                </div>
+            </div>
+            <hr >
+            <div class="col text-center my-2" >
+                <p id="counter" >0</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

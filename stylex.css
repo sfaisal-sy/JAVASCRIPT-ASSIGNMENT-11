@@ -1,0 +1,17 @@
+body {
+    background-color: black;;
+    color: antiquewhite;
+}
+a{
+    color: antiquewhite;
+}
+
+.container{
+    border: 2px solid red;
+}
+
+
+
+.button{
+    background-color: antiquewhite;
+}
